@@ -2,6 +2,8 @@
 
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/bluesky-posts-skills).**
 
+![Bluesky Posts Skills: organic social workflows](assets/cover.png)
+
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
 12 practical Bluesky and AT Protocol Agent Skills for organic post writing, threads, rich text, accessibility, link previews, repurposing, reply drafts, search, listening, identity and reporting.
