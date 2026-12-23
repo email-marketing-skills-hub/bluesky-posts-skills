@@ -1,8 +1,8 @@
 {
   "name": "automations-bluesky-posts-skills",
-  "displayName": "Bluesky Posts Skills - Automations.app",
-  "version": "1.0.0",
-  "description": "12 practical Bluesky and AT Protocol Agent Skills for organic post writing, threads, rich text, accessibility, link previews, repurposing, reply drafts, search, listening, identity and reporting.",
+  "displayName": "Bluesky Posts Skills by Automations.app",
+  "version": "1.0.1",
+  "description": "Independent writing skills developed by Automations.app for use with Bluesky. Not affiliated with, sponsored by, or endorsed by Bluesky. Fifteen instruction-only workflows for drafting, accessibility, threads, editorial planning, public evidence and review; no live integration or posting.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"
@@ -22,5 +22,7 @@
     "content marketing",
     "agent skills"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/email-marketing-skills-hub/bluesky-posts-skills#readme",
+  "supportUrl": "https://github.com/email-marketing-skills-hub/bluesky-posts-skills/issues"
 }

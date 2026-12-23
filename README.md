@@ -1,14 +1,16 @@
-# Bluesky Posts Skills - Automations.app
+# Bluesky Posts Skills by Automations.app
+
+![Independent social writing skills by Automations.app](https://github.com/email-marketing-skills-hub/bluesky-posts-skills/blob/branded-showcase/assets/cover.png?raw=true)
 
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/bluesky-posts-skills).**
 
-[Automations.app](https://automations.app/) · [MIT License](LICENSE)
+[Automations.app](https://automations.app/) · [Documentation (this README)](https://github.com/email-marketing-skills-hub/bluesky-posts-skills#readme) · [Pack support / issues](https://github.com/email-marketing-skills-hub/bluesky-posts-skills/issues) · [MIT License](LICENSE)
 
-12 practical Bluesky and AT Protocol Agent Skills for organic post writing, threads, rich text, accessibility, link previews, repurposing, reply drafts, search, listening, identity and reporting.
+Independent writing skills developed by Automations.app for use with Bluesky. Not affiliated with, sponsored by, or endorsed by Bluesky. Fifteen instruction-only workflows for drafting, accessibility, threads, editorial planning, public evidence and review; no live integration or posting.
 
 A Bluesky-specific companion to [Social Media & Scheduling Skills](https://github.com/email-marketing-skills-hub/social-media-and-scheduling-skills), covering the platform’s editorial constraints, identity and public-data limitations rather than generic scheduling. These are independent, instruction-only skills, not an official Bluesky product, API, connector, publishing integration or guarantee of host functionality.
 
-Skills accept approved briefs, sanitized exports and fictional practice data. Optional live reads require a separate appropriate tool and authorization; the host and tool providers may process data according to their policies. The instructions ask for no credentials, never send or publish posts, and do not include executable scripts.
+By default, these skills work entirely from supplied approved briefs, sanitized exports and fictional practice data. The pack does not itself perform network requests, collect telemetry, install integrations or transfer data. These instruction-only skills do not invoke tools or perform live data reads; users may separately verify facts using their own client or supply sanitized evidence. The host client may process input according to its own policies. The instructions ask for no credentials, never send or publish posts, and do not include executable scripts.
 
 ## Install
 
@@ -44,14 +46,20 @@ See the [fictional worked example](examples/organic-review.md).
 | [Organic engagement and reporting](skills/bluesky-engagement-report/SKILL.md) | Build an honest Bluesky organic-post report from public engagement counts and optional authorized first-party data. |
 | [Organic editorial experiments](skills/bluesky-editorial-experiment/SKILL.md) | Design a small human-reviewed Bluesky content experiment with defensible comparison, decision rules and integrity checks. |
 
+| [Conversation boundary review](skills/bluesky-conversation-boundary-review/SKILL.md) | Compare reply and quote drafts; check audience concerns and whether human review is needed. |
+| [Disclosure and claims review](skills/bluesky-disclosure-and-claims-review/SKILL.md) | Identify unverified claims and commercial relationships before human publication. |
+| [Human publication handoff](skills/bluesky-human-publication-handoff/SKILL.md) | Prepare an exact-copy checklist with accessibility, identity, timezone and draft status. |
+
 ## Evidence and publication safeguards
 
 - Count the current provider text limits correctly; rich-text facet indices refer to UTF-8 bytes, and exact linked identities and destinations matter.
 - Treat public counts as observed counters, not impressions, click-through rate, unique people or historical engagement unless separately supported by matching data.
-- Distinguish a proposed draft, an authorized read, and publication approval. Nothing in this pack performs publication, scheduling or engagement actions.
+- Distinguish proposed drafts, supplied evidence, and human publication approval. Nothing in this pack performs publication, scheduling or engagement actions.
 - Respect moderation, deletion, rate limits, privacy and copyright. Never collect private or unnecessary personal details or circumvent restricted access.
 
-## Official references
+## External Bluesky and AT Protocol reference material
+
+These are third-party platform references. They are not Automations.app product documentation, support links, sponsorship or endorsement.
 
 - [Bluesky posts guide](https://docs.bsky.app/docs/advanced-guides/posts)
 - [Bluesky rich text](https://docs.bsky.app/docs/advanced-guides/post-richtext)
